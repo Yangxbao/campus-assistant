@@ -1,27 +1,10 @@
-<div align="center">
+<img src=".github/cover.svg" width="100%" alt="Campus Assistant — WeChat  /  Spring Boot  /  Vue" />
 
-# 🎓 湖工商校园助手 · Campus Assistant
+**Campus Assistant**　湖南工商大学非官方校园助手。查找教室插座、识别课表、发布失物招领，也能分享自习状态。
 
-**面向在校学生的校园社区服务小程序 · 三端全栈项目**
+[快速开始](#-快速开始)　·　[功能](#-三端功能总览)　·　[架构](#-架构)
 
-微信小程序（原生 JS）+ Spring Boot 3 后端 + Vue3 管理后台
-
-`教室资料共建` `插座位置地图` `课表 OCR` `失物招领` `自习状态分享`
-
-[![Java](https://img.shields.io/badge/Java-17-orange)](https://openjdk.org/projects/jdk/17/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2-green)](https://spring.io/projects/spring-boot)
-[![MyBatis-Plus](https://img.shields.io/badge/MyBatis--Plus-3.5-blue)](https://baomidou.com/)
-[![Vue](https://img.shields.io/badge/Vue-3.5-brightgreen)](https://vuejs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue)](https://www.typescriptlang.org/)
-[![MySQL](https://img.shields.io/badge/MySQL-8.0-4479a1)](https://www.mysql.com/)
-[![Redis](https://img.shields.io/badge/Redis-7-red)](https://redis.io/)
-[![License](https://img.shields.io/badge/License-MIT-yellow)](./LICENSE)
-
-> ⚠️ 本项目为**学生社区项目**，非学校官方应用，未获得学校授权，不使用任何学校官方标识。数据库中的楼宇/教室信息均为**演示数据**。
-
-</div>
-
----
+> 社区项目，未经学校授权。楼宇与教室信息使用演示数据。
 
 ## ✨ 为什么做这个项目
 
@@ -157,20 +140,7 @@ campus-assistant/
 
 本项目为个人学习与社区实践用途：非学校官方应用；演示数据不代表真实校园状况；OCR 未配置时返回明确提示而非伪造结果；请勿用于商业用途。
 
-## 🧑‍💻 作者的其他项目
-
-| 项目 | 简介 |
-|---|---|
-| 🔍 [DevPilot](https://github.com/Yangxbao/DevPilot) | 自托管 AI 研发协作平台：代码库索引 + 语义检索 + 带证据引用的 AI 问答与 Bug 根因分析（Java） |
-| 🤖 [AgentOS](https://github.com/Yangxbao/AgentOS) | 本地运行的 AI 数字员工协作系统：公司/岗位 → AI 员工 → 任务派工 → 多 Agent 受控执行（Python） |
-| 📚 [docmind](https://github.com/Yangxbao/docmind) | 本地优先的 RAG 文档知识库（Java） |
-| 🎯 [OfferDojo](https://github.com/Yangxbao/OfferDojo) | 大学生实战学习平台：220 道模拟任务 + 八股题库 + 学习路线（Java） |
-| 🌟 [PetLife](https://github.com/Yangxbao/PetLife) | Android 自律养成电子宠物（Kotlin + Jetpack Compose） |
-| 👵 [grandma-home](https://github.com/Yangxbao/grandma-home) | 适老化 Android 桌面：大字界面 · 家人一键通话（Kotlin） |
-| 🧹 [windows-file-map](https://github.com/Yangxbao/windows-file-map) | 本机文件地图与一键清理助手：只读盘点 + 白名单安全清理（纯 Python 标准库） |
-| 🗺️ [FMap](https://github.com/Yangxbao/FMap) | AI 文件资产地图（Rust · 只读 · 隐私优先） |
-
-> 📫 更多项目见 [我的 GitHub 主页](https://github.com/Yangxbao)
+[更多开源项目](https://github.com/Yangxbao)
 
 ## 📄 License
 
